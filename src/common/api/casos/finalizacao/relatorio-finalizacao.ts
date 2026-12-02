@@ -78,3 +78,7 @@ export async function salvarComentarioAtorRelatorio(
     );
     return data || null;
 }
+
+export async function finalizarCaso(idCaso: number) {
+    await api.post(`/api/v1/casos/${idCaso}/finalizacao/finalizar-caso`);
+}
