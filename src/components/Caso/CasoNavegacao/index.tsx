@@ -22,7 +22,8 @@ const STATUS_ORDER = [
     'EM_INVESTIGACAO',
     'EM_INTERVENCAO',
     'INTERVENCAO_FINALIZADA',
-    'EM_FINALIZACAO'
+    'EM_FINALIZACAO',
+    'FINALIZADO'
 ];
 
 function statusIndex(status: string): number {
